@@ -8,11 +8,11 @@ AI Inside: watch a tiny transformer read your text, step by step, from tokens to
 
 ## Short post (English)
 
-I built AI Inside, an open-source page that shows how a language model reads text: byte-pair tokens, embeddings, causal attention and sampling. It is an educational simulation with untrained weights, and the page says so. Live: https://evo-dev-solutions.netlify.app/ai-inside/ Code: https://github.com/evo-dev-solutions/ai-inside
+I built AI Inside, an open-source page that shows how a language model reads text: byte-pair tokens, embeddings, causal attention and sampling. It is an educational simulation with untrained weights, and the page says so. Live: https://evo-dev-solutions.github.io/ai-inside/ Code: https://github.com/evo-dev-solutions/ai-inside
 
 ## Short post (French)
 
-J'ai publié AI Inside, une page open source qui montre comment un modèle de langage lit un texte : jetons, plongements, attention et échantillonnage. C'est une simulation pédagogique avec des poids non entraînés, et la page l'indique. En ligne : https://evo-dev-solutions.netlify.app/ai-inside/ Code : https://github.com/evo-dev-solutions/ai-inside
+J'ai publié AI Inside, une page open source qui montre comment un modèle de langage lit un texte : jetons, plongements, attention et échantillonnage. C'est une simulation pédagogique avec des poids non entraînés, et la page l'indique. En ligne : https://evo-dev-solutions.github.io/ai-inside/ Code : https://github.com/evo-dev-solutions/ai-inside
 
 ## Talking points
 

@@ -9,7 +9,7 @@
 
 > This is an educational simulation. The network's weights are generated from a fixed seed and are **not trained**, so its predictions demonstrate the mechanics, not good language.
 
-Live demo: <https://evo-dev-solutions.netlify.app/ai-inside/> (English by default, French via the **FR** button or `?lang=fr`).
+Live demo: <https://evo-dev-solutions.github.io/ai-inside/> (English by default, French via the **FR** button or `?lang=fr`).
 
 ![AI Inside in English](docs/screenshots/desktop.png)
 
